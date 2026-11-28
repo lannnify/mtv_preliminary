@@ -10,7 +10,7 @@ class BreguetResult:
     final_mass: float
     propellant_mass: float
     mass_fraction: float
-    acheived_range: float
+    achieved_range: float
 
     characteristic_exponent: float
 
@@ -19,7 +19,7 @@ class BreguetResult:
 
 def breguet_prop(
         initial_mass: float,
-        final_mass: float,
+        range: float,
         prop_eff: float, 
         sfc: float, 
         l_d: float,
