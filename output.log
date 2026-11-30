@@ -1,0 +1,60 @@
+[Running] python -u "c:\Users\alanz\mtv_example_solver\mtv_prelim_reference\main.py"
+MTV preliminary assumptions model; computed passes do not establish physical validation.
+Status: converged_unverified; converged=True; physical feasibility=None
+Computed constraints passed: True
+Mass balance converged; computed checks and missing validation are separate.
+Prescribed payload: 1100.000 kg
+Closed takeoff mass: 4247.198 kg
+Last completed iteration: 79; trial=4247.197959 kg; calculated=4247.197588 kg
+Mass residual (calculated-trial): -0.000370588 kg; relative residual: 8.72547087e-08
+Empty mass: 1911.239 kg
+Nominal propellant: 1101.127 kg
+Cruise propellant: 742.676 kg
+VTOL propellant: 239.204 kg
+Transition allowance: 119.247 kg
+Loiter propellant: 0.000 kg
+Reserve retained: 110.113 kg
+Unusable retained: 24.719 kg
+Loaded propellant: 1235.959 kg
+Loaded methane: 274.657 kg
+Loaded oxygen: 961.301 kg
+Cruise-entry mass: 4045.556 kg
+Cruise-exit mass: 3302.880 kg
+Wing area=196.848 m�; span=48.602 m; MAC=4.200 m
+Actual cruise entry: CL=0.488967, L/D=11.390518, required thrust=1316.899 N, Mach=0.6071563501205547
+Minimum cruise maximum-thrust margin=2483.101 N; minimum-throttle margin=855.804 N
+Empty component [all_empty_hardware]: 1911.239 kg
+Segment [vertical departure]: 4247.198 -> 4111.683 kg; burn=135.515 kg
+Segment [outbound transition allowance]: 4111.683 -> 4045.556 kg; burn=66.127 kg
+Segment [rocket cruise]: 4045.556 -> 3302.880 kg; burn=742.676 kg
+Segment [level loiter at cruise speed]: 3302.880 -> 3302.880 kg; burn=0.000 kg
+Segment [inbound transition allowance]: 3302.880 -> 3249.761 kg; burn=53.119 kg
+Segment [vertical landing]: 3249.761 -> 3146.071 kg; burn=103.690 kg
+PASS: cruise_lift; margin=0.7110332613442245 ; numerical allowance=0.0. Maximum CL at entry for fixed speed, altitude and wing.
+PASS: cruise_stall_ratio; margin=0.2665741793717433 ; numerical allowance=0.0. 
+PASS: cruise_mach; margin=0.09284364987944527 ; numerical allowance=0.0. 
+PASS: dynamic_pressure; margin=144.15732851325916 Pa; numerical allowance=0.0. 
+PASS: polar_model_domain; margin=0.09284364987944527 ; numerical allowance=0.0. Assumed domain only; does not validate CD0, e or CLmax.
+UNAVAILABLE: aerodynamic_data_validation; margin=None ; numerical allowance=0.0. Prescribed coefficients lack supplied Re/Mach/full-aircraft validation evidence.
+PASS: cruise_max_thrust; margin=2483.101136726047 N; numerical allowance=0.0. 
+PASS: cruise_min_throttle; margin=855.8042884297954 N; numerical allowance=0.0. 
+PASS: vtol_thrust_to_weight; margin=0.30000000000000004 ; numerical allowance=0.0. 
+PASS: hover_thrust; margin=7878.552213786634 N; numerical allowance=0.0. 
+UNAVAILABLE: vtol_min_throttle; margin=None ; numerical allowance=0.0. Protected inputs do not define VTOL throttle limits.
+UNAVAILABLE: vertical_trajectory; margin=None ; numerical allowance=0.0. Equivalent times do not verify ascent or landing dynamics.
+UNAVAILABLE: transition_trajectory; margin=None ; numerical allowance=0.0. Equivalent budget does not verify acceleration/deceleration or climb.
+PASS: structural_load_factor; margin=1.5 ; numerical allowance=0.0. This aircraft model requires limit load factor >=1.
+UNAVAILABLE: wing_structure; margin=None ; numerical allowance=0.0. Empirical mass does not verify wing strength or stiffness.
+UNAVAILABLE: full_aircraft_structure; margin=None ; numerical allowance=0.0. No complete shear/buckling/torsion/joints/fatigue/VTOL-load or yield verification.
+PASS: mass_closure; margin=1.2745291272184955e-08 ; numerical allowance=0.0. Exact solver criterion abs(calculated-trial)/trial <= tolerance; no extra epsilon.
+PASS: positive_mass; margin=1911.239081511582 kg; numerical allowance=0.0. 
+PASS: nonnegative_propellant; margin=24.71917013630048 kg; numerical allowance=0.0. 
+PASS: retained_propellant; margin=0.0003705880208144663 kg; numerical allowance=0.00042471979589146265. Landing retains dry mass, payload, reserve and unusable propellant; closure tolerance allowed.
+Model limitation: Independent engine banks; VTOL minimum throttle unspecified (assumed zero).
+Model limitation: No climb/descent trajectory, boiloff, or installation performance losses beyond inputs.
+Model limitation: Reserves/unusable retain nominal consumption-weighted methane/oxygen composition.
+Model limitation: Transition duration is an equivalent budget; trajectory feasibility is unverified.
+Model limitation: Empirical empty fraction; structure and installation sizing unverified.
+
+[Done] exited with code=0 in 2.64 seconds
+
